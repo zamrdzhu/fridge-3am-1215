@@ -14,6 +14,7 @@ Drafting notes (judged funny first, then relatable, then fresh):
   - "you only visit me at 3am" lands the relatable habit — nobody
     opens the fridge with purpose at 3am, they just visit — and
     gives the fridge its grievance without explaining the joke.
+  - Lowercase throughout, like a real text sent half-asleep.
 """
 
 import os
